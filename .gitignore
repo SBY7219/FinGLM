@@ -64,6 +64,22 @@ logs/
 *.tmp
 *.temp
 
-# Model checkpoints (if large)
-# checkpoint*/
-# *.bin
+# Large files and archives
+*.zip
+*.rar
+*.tar.gz
+*.pdf
+*.docx
+*.bin
+*.pth
+*.pt
+
+# Model checkpoints and training data
+checkpoint*/
+ptuning/*/checkpoint*/
+ptuning/*/*.zip
+ptuning/*/*.bin
+
+# Large binary files
+xpdf/
+天池SMP+2023+ChatGLM金融大模型挑战赛.pdf
